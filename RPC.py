@@ -1,8 +1,8 @@
 import random
 
-_orig_input, _ok = input, {"y", "n", "1", "2", "3"}
+_orig_input, idkman = input, {"y", "n", "1", "2", "3"}
 def input(p=""):
-    while (v := _orig_input(p).strip().lower()) not in _ok: print("(insert correct input)")
+    while (v := _orig_input(p).strip()) not in idkman: print("(insert correct input)")
     return v
 
 B=str(input("Press Y to keep playing, N to stop\n"))
@@ -34,3 +34,4 @@ while B=='y':
         print("You chose Rock, Sys chose Sissor, You Wonnnn, WOW man 😭")
 
     B=input("Press Y to keep playing, N to stop\n")
+
